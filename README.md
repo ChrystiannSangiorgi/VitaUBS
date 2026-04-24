@@ -8,7 +8,7 @@
 
 ## 📌 Visão Geral
 
-O **VitaUBS** é um aplicativo mobile projetado para eliminar o deslocamento desnecessário de idosos até as Unidades Básicas de Saúde (UBS). Com o app, o usuário consegue verificar — antes de sair de casa — se o medicamento de uso contínuo está disponível na farmácia da UBS mais próxima.
+O **VitaUBS** é um aplicativo mobile projetado para eliminar o deslocamento desnecessário de idosos até as Unidades Básicas de Saúde (UBS). Com o app, o usuário consegue verificar, antes de sair de casa, se o medicamento de uso contínuo está disponível na farmácia da UBS mais próxima.
 
 | | |
 |---|---|
@@ -35,7 +35,7 @@ O **VitaUBS** é um aplicativo mobile projetado para eliminar o deslocamento des
 
 ## 🔍 O Problema
 
-Milhões de idosos brasileiros dependem de medicamentos de uso contínuo distribuídos gratuitamente pelo SUS. O processo atual exige que o usuário se desloque fisicamente até a UBS — sem nenhuma informação prévia sobre o estoque — apenas para descobrir, na fila, que o remédio está em falta.
+Milhões de idosos brasileiros dependem de medicamentos de uso contínuo distribuídos gratuitamente pelo SUS. O processo atual exige que o usuário se desloque fisicamente até a UBS, sem nenhuma informação prévia sobre o estoque apenas para descobrir na fila que o remédio está em falta.
 
 ```
 Idoso percebe que     →    Organiza     →    Desloca-se     →    Descobre que    →    Volta
